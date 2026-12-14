@@ -12,7 +12,7 @@ export default function Skills() {
 
       <section className="section" aria-label="Technical skills">
         <div className="container">
-          <SkillTiles withText />
+          <SkillTiles/>
         </div>
       </section>
 
